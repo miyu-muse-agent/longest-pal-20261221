@@ -24,6 +24,7 @@ function longestPalindrome(buf: Buffer, start: number, end: number): number {
     }
     d1[i] = k;
     if (2 * k - 1 > best) best = 2 * k - 1;
+    if (best === n) return best;
     if (i + k - 1 > r) {
       l = i - k + 1;
       r = i + k - 1;
